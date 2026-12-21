@@ -1,0 +1,4 @@
+interface:
+  display_name: "映物 · 商品图创作"
+  short_description: "用商品原图制作电商展示图和真实使用场景图，核对包装细节并支持局部改稿"
+  default_prompt: "用 $yingwu-product-images 把这张商品照做成两张方图，一张棚拍展示，一张真实使用场景，保留原包装。"
